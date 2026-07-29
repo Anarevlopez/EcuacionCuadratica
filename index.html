@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecuación Cuadrática</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div><a href="#home">HOME</a></div>
+      <div><a href="#calculadora">CALCULADORA</a></div>
+    </header>
+    <br />
+    <div class="fondo2" id="home">
+      <h1 class="titulo">Ecuación Cuadrática</h1>
+      <div class="tarjeta">
+        <h3>Definición</h3>
+
+        <p>
+          Es una igualdad algebraica en la que la variable principal está
+          elevada al cuadrado. A diferencia de las ecuaciones lineales, que
+          representan líneas rectas y tienen solo una solución, las ecuaciones
+          cuadráticas representan curvas geométricas llamadas parábolas y pueden
+          tener hasta dos soluciones reales (o complejas).
+        </p>
+      </div>
+      <div class="tarjeta">
+        <h3>Fórmula General</h3>
+        <p>La forma estándar o general de una ecuación cuadrática es:</p>
+        <p class="formula">a·x<sup>2</sup> + b·x + c = 0</p>
+      </div>
+      <div class="tarjeta">
+        <h3>¿Qué representan a, b y c?</h3>
+        <p>
+          <strong>a</strong> (Coeficiente cuadrático): Representa el número que
+          acompaña a x<sup>2</sup>. Indica la curvatura y apertura de la
+          parábola.
+        </p>
+        <ul class="lista">
+          <li>
+            Condición indispensable: si a = 0, el término x<sup>2</sup>
+            desaparece y la ecuación se convierte en lineal.
+          </li>
+          <li>Si a &gt; 0, la parábola se abre hacia arriba.</li>
+          <li>Si a &lt; 0, la parábola se abre hacia abajo.</li>
+        </ul>
+        <p>
+          <strong>b</strong> (Coeficiente lineal): Representa el número que
+          acompaña a x. Modifica la posición del vértice de la parábola
+          horizontal y verticalmente.
+        </p>
+        <p>
+          <strong>c</strong> (Término independiente): Es la constante sin
+          variable x. Indica el punto exacto donde la gráfica corta al eje
+          vertical.
+        </p>
+      </div>
+      <div class="tarjeta">
+        <h3>El Discriminante (D)</h3>
+        <p>
+          El discriminante es la expresión dentro de la raíz cuadrada de la
+          fórmula general:
+        </p>
+        <p class="formula">D = b<sup>2</sup> - 4ac</p>
+        <p>
+          Su valor nos indica la cantidad y tipo de soluciones que tiene la
+          ecuación, antes de resolverla del todo:
+        </p>
+        <ul class="lista">
+          <li>D &gt; 0 : tiene dos soluciones reales diferentes.</li>
+          <li>D = 0 : tiene una solución real</li>
+          <li>D &lt; 0: tiene dos soluciones complejas</li>
+        </ul>
+      </div>
+      <div class="tarjeta">
+        <h3>Ejemplo resuelto</h3>
+        <p class="formula">x<sup>2</sup> - 5x + 6 = 0</p>
+
+        <ol class="lista">
+          <li><strong>Coeficientes:</strong> a = 1, b = -5, c = 6</li>
+          <br />
+          <li>
+            <strong>Discriminante (D):</strong>
+            <br />
+            D = b<sup>2</sup> - 4ac<br />
+            (-5)<sup>2</sup> - 4(1)(6)<br />
+            25 - 24 = 1
+          </li>
+          <br />
+          <li>
+            <strong>Aplicar fórmula general:</strong>
+            <br />
+            x = (-b ± √D) / 2a
+            <br />
+            x<sub>1</sub> = (5 + 1) / 2 = <strong>3</strong>
+            <br />
+            x<sub>2</sub> = (5 - 1) / 2 = <strong>2</strong>
+          </li>
+        </ol>
+
+        <p><strong>Resultado:</strong></p>
+        <p>x<sub>1</sub> = 3 y x<sub>2</sub> = 2</p>
+      </div>
+      <div class="tarjeta" id="calculadora">
+        <h1>Calculadora</h1>
+        <p>Ingrese los valores de a, b y c de la ecuación</p>
+
+        <p class="formula">a·x<sup>2</sup> + b·x + c = 0</p>
+
+        <div>
+          <div>
+            <label for="a">Valor de a:</label>
+            <input type="number" id="a" />
+          </div>
+          <div>
+            <label for="b">Valor de b:</label>
+            <input type="number" id="b" />
+          </div>
+          <div>
+            <label for="c">Valor de c:</label>
+            <input type="number" id="c" />
+          </div>
+          <button onclick="resolver()">Calcular Raíces</button>
+          <div>
+            <p id="resultado"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br />
+    <script src="script.js"></script>
+
+    <footer>
+      <a class="pie">ANA MARIA ARÉVALO LÓPEZ 4BCC</a>
+    </footer>
+  </body>
+</html>

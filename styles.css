@@ -1,0 +1,139 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  background-image: url(img/fondo2.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.tarjeta {
+  background-color: rgba(255, 255, 255, 0.98);
+  border: 2px rgba(170, 222, 139) solid;
+  border-radius: 2px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  padding: 2px 20px 0 20px;
+  margin-bottom: 5;
+}
+
+.formula {
+  font-weight: bold;
+}
+
+.lista {
+  text-align: justify;
+}
+
+.titulo {
+  color: rgba(170, 222, 139);
+  text-align: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin: 40px;
+}
+
+.fondo2 {
+  background-color: rgba(2, 47, 2, 0.9);
+  height: 100%;
+}
+
+h3,
+h1 {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+input {
+  background-color: white;
+  border: 1px #022f02 solid;
+  font-weight: bold;
+  padding: 5px 30px 5px 30px;
+  border-radius: 10px;
+  margin: 10px 10px 10px 10px;
+}
+
+h3,
+p,
+li,
+h1 {
+  color: #022f02;
+}
+
+header {
+  width: 100%;
+  background-color: rgba(2, 47, 2, 0.9);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  box-sizing: border-box;
+}
+
+header a,
+footer a {
+  color: rgba(170, 222, 139);
+  text-decoration: none;
+  font-weight: bold;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+footer {
+  text-align: center;
+  width: 100%;
+  background-color: rgba(2, 47, 2, 0.9);
+  padding: 10px;
+}
+
+button {
+  background-color: #022f02;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+  border: 2px rgba(170, 222, 139) solid;
+}
+
+button:hover {
+  background-color: rgba(170, 222, 139);
+  color: #022f02;
+  border: 2px #022f02 solid;
+}
+
+@media (max-width: 680px) {
+  input {
+    flex-direction: column;
+    align-items: center;
+    width: 65px;
+    flex-wrap: wrap;
+  }
+
+  .tarjeta {
+    width: 95%;
+    margin: 10px;
+    padding: 10px 15px 0 15px;
+  }
+
+  header {
+    padding: 10px 15px;
+  }
+
+  header a {
+    font-size: 0.9rem;
+  }
+
+  .titulo {
+    margin: 20px;
+    font-size: 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+}
